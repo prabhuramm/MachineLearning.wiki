@@ -68,3 +68,9 @@ For example, when provided with a dataset about houses, a classification algorit
 Here, the houses will be classified whether their prices fall into two discrete categories: above or below the said price.
 
 **Examples of the common classification algorithms include logistic regression, Naïve Bayes, decision trees, and K Nearest Neighbors.**
+
+
+
+### Cost Function 
+
+Cost function J . 
