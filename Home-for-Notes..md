@@ -74,3 +74,9 @@ Here, the houses will be classified whether their prices fall into two discrete 
 ### Cost Function 
 
 Cost function J . 
+
+
+Gradient Function 
+
+- To minimize the cost function Jø = J
+
